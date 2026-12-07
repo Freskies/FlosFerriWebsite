@@ -1,29 +1,11 @@
 [
 	{
-		"id": "festa-diritto-gioco-2026",
-		"title": {
-			"it": "Festa del diritto al gioco",
-			"en": "Right to Play Festival"
-		},
-		"date": "2026-05-24",
-		"location": "Ravenna",
-		"category": {
-			"it": "FESTA",
-			"en": "FESTIVAL"
-		},
-		"description": {
-			"it": "Animazione al parco mani fiorite.",
-			"en": "Animation at the Mani Fiorite park."
-		},
-		"image": "soldati.jpg"
-	},
-	{
-		"id": "didattiche-castello-bardi-2026",
+		"id": "didattiche-castello-bardi-2027",
 		"title": {
 			"it": "Didattiche al castello di Bardi",
-			"en": "Teaching at Bardi Castle"
+			"en": "Medieval Life at Bardi Castle"
 		},
-		"date": "2026-05-31",
+		"date": "2027-04/05",
 		"location": "Bardi (PR)",
 		"category": {
 			"it": "DIDATTICA",
@@ -36,51 +18,13 @@
 		"image": "soldati.jpg"
 	},
 	{
-		"id": "palio-sparviero-2026",
-		"title": {
-			"it": "Palio dello Sparviero",
-			"en": "Sparrowhawk Palio"
-		},
-		"date": "2026-06-20",
-		"endDate": "2026-06-21",
-		"location": "Cervarese S. Croce (PD)",
-		"category": {
-			"it": "RIEVOCAZIONE",
-			"en": "REENACTMENT"
-		},
-		"description": {
-			"it": "Campo e Battaglia.",
-			"en": "Camp and Battle."
-		},
-		"image": "soldati.jpg"
-	},
-	{
-		"id": "feste-medievali-offagna-2026",
-		"title": {
-			"it": "Feste medievali di Offagna",
-			"en": "Offagna Medieval Festivals"
-		},
-		"date": "2026-07-18",
-		"endDate": "2026-07-26",
-		"location": "Offagna (AN)",
-		"category": {
-			"it": "RIEVOCAZIONE",
-			"en": "REENACTMENT"
-		},
-		"description": {
-			"it": "Vita da campo e didattiche.",
-			"en": "Camp life and teaching activities."
-		},
-		"image": "soldati.jpg"
-	},
-	{
-		"id": "camunerie-2026",
+		"id": "camunerie-2027",
 		"title": {
 			"it": "Camunerie il castello che rivive",
 			"en": "Camunerie the castle that lives again"
 		},
-		"date": "2026-08-07",
-		"endDate": "2026-08-11",
+		"date": "2027-08-06",
+		"endDate": "2027-08-10",
 		"location": "Breno (BS)",
 		"category": {
 			"it": "RIEVOCAZIONE",
@@ -93,13 +37,13 @@
 		"image": "soldati.jpg"
 	},
 	{
-		"id": "palio-isola-dovarese-2026",
+		"id": "palio-isola-dovarese-2027",
 		"title": {
 			"it": "Palio di Isola Dovarese",
 			"en": "Palio of Isola Dovarese"
 		},
-		"date": "2026-09-11",
-		"endDate": "2026-09-13",
+		"date": "2027-09-10",
+		"endDate": "2027-09-12",
 		"location": "Isola Dovarese (CR)",
 		"category": {
 			"it": "RIEVOCAZIONE",
@@ -112,13 +56,13 @@
 		"image": "soldati.jpg"
 	},
 	{
-		"id": "relazioni-ravenna-venezia-2026",
+		"id": "relazioni-ravenna-venezia-2027",
 		"title": {
 			"it": "Delle antiche relazioni tra Ravenna e Venezia",
 			"en": "On the ancient relations between Ravenna and Venice"
 		},
-		"date": "2026-09-26",
-		"endDate": "2026-09-27",
+		"date": "2027-09-25",
+		"endDate": "2027-09-26",
 		"location": "Ravenna",
 		"category": {
 			"it": "RIEVOCAZIONE",
@@ -127,43 +71,6 @@
 		"description": {
 			"it": "Campi, didattiche e combattimenti.",
 			"en": "Camps, teaching and combat."
-		},
-		"image": "soldati.jpg"
-	},
-	{
-		"id": "villafranca-nella-storia-2026",
-		"title": {
-			"it": "Villafranca nella storia",
-			"en": "Villafranca in history"
-		},
-		"date": "2026-10-10",
-		"endDate": "2026-10-11",
-		"location": "Villafranca (VR)",
-		"category": {
-			"it": "RIEVOCAZIONE",
-			"en": "REENACTMENT"
-		},
-		"description": {
-			"it": "Campo e combattimenti.",
-			"en": "Camp and combat."
-		},
-		"image": "soldati.jpg"
-	},
-	{
-		"id": "mezzano-2026",
-		"title": {
-			"it": "Mezzano",
-			"en": "Mezzano"
-		},
-		"date": "2026-10-18",
-		"location": "Mezzano (RA)",
-		"category": {
-			"it": "FESTA",
-			"en": "FESTIVAL"
-		},
-		"description": {
-			"it": "Corteo e animazione.",
-			"en": "Parade and animation."
 		},
 		"image": "soldati.jpg"
 	}
